@@ -1,0 +1,9 @@
+
+> luxury-gifting-landing@1.0.0 dev
+> npx vite --port 3000
+
+
+  VITE v7.1.12  ready in 298 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://172.20.5.144:3000/
